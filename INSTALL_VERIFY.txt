@@ -1,0 +1,16 @@
+Exercice 0.1 — Installation & preuve (obligatoire)
+
+== Commande : java -version ==
+openjdk version "21.0.8" 2025-07-15
+OpenJDK Runtime Environment (build 21.0.8+9-Ubuntu-0ubuntu124.04.1)
+OpenJDK 64-Bit Server VM (build 21.0.8+9-Ubuntu-0ubuntu124.04.1, mixed mode, sharing)
+
+== Commande : javac -version ==
+javac 21.0.8
+
+== Commande : which java ==
+/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+
+== Commande : echo $JAVA_HOME ==
+/usr/lib/jvm/java-21-openjdk-amd64
+
